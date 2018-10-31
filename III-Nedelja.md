@@ -1,6 +1,8 @@
 # OOP principi
 ## Objekti
 ## Nasledjivanje
+## Polimorfizam
+## Enkapsulacija
 # Varijable
 # Konstante
 # Operatori
